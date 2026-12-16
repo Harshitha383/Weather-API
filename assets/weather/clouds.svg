@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="200" height="200" viewBox="0 0 200 200">
+
+  <defs>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF176"/>
+      <stop offset="100%" stop-color="#FF9800"/>
+    </linearGradient>
+
+    <linearGradient id="cloud" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#B3D9F5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sun rays -->
+  <g stroke="#FFB300" stroke-width="7"
+     stroke-linecap="round">
+    <path d="M100 13 V30"/>
+    <path d="M49 34 L60 47"/>
+    <path d="M151 34 L140 47"/>
+    <path d="M28 85 L43 89"/>
+    <path d="M172 85 L157 89"/>
+  </g>
+
+  <!-- Sun -->
+  <circle cx="100" cy="82" r="43"
+          fill="url(#sun)"/>
+
+  <!-- Fluffy cloud -->
+  <path d="M42 145
+    C19 145 17 113 43 106
+    C43 79 78 68 95 91
+    C111 53 164 67 164 105
+    C191 107 194 145 164 150
+    Z"
+    fill="url(#cloud)"
+    stroke="#FFFFFF"
+    stroke-width="2"/>
+
+  <!-- Cloud highlight -->
+  <path d="M49 112
+    C57 93 76 91 88 101"
+    fill="none"
+    stroke="white"
+    stroke-width="5"
+    stroke-linecap="round"/>
+
+</svg>
