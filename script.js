@@ -57,6 +57,8 @@ async function  updateWeatherInfo(city) {
     }=weatherData
 
     countryTxtSection.textContent = country
+    tempTxtSection.textContent = Math.round(temp) + '°C'
+    conditionTxtSection.textContent = main
 
     showDisplaySection(weatherInfoSection)
             
